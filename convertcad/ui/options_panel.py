@@ -314,7 +314,8 @@ class OptionsPanel(QScrollArea):
         self._row(sec, tr("Curve precision"), self.precision)
         self.hatches = sec.add(self._check(
             tr("Solid fills as hatches"),
-            tr("Filled areas become solid HATCH entities on layer HATCH.")))
+            tr("Filled areas become solid HATCH entities on layer HATCH by default. "
+               "In colour layer mode, each RGB colour gets its own HATCH_RRGGBB layer.")))
         self.hatch_patterns = sec.add(self._check(
             tr("Rebuild hatch patterns"),
             tr("CAD programs print hatches as hundreds of separate lines, "

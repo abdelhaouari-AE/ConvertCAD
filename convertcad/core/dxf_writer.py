@@ -550,9 +550,14 @@ class DxfWriter:
             self._warn_once("r12hatch", f"{len(candidates)} solid fill(s) not "
                             "exported: HATCH does not exist in DXF R12.")
             return
-        layer = self._role_layer(LAYER_HATCH, (128, 128, 128))
         for f in candidates:
             try:
+                if self.s.layer_mode == "color":
+                    # Use source RGB before ACI or neutral colour mapping.
+                    name = f"{LAYER_HATCH}_{ezcolors.rgb2int(f.color):06X}"
+                    layer = self._role_layer(name, f.color)
+                else:
+                    layer = self._role_layer(LAYER_HATCH, (128, 128, 128))
                 ca = self._color_attribs(f.color, layer)
                 hatch = self.msp.add_hatch(color=ca.get("color", 256),
                                            dxfattribs={"layer": layer})

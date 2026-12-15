@@ -41,7 +41,7 @@ F3 activa o desactiva la referencia.
 | Curvas en varios trozos | Una **SPLINE** exacta |
 | Segmentos que se tocan | Una **LWPOLYLINE** (cerrada si forma un bucle) |
 | Patrones de trazos, o trazos dibujados como piezas sueltas | Una línea con un tipo de línea **CENTER**, **DASHED**, **DASHDOT**, **PHANTOM**… medido en el PDF |
-| Áreas rellenas | **HATCH** sólido en la capa HATCH |
+| Áreas rellenas | **HATCH** sólido en la capa HATCH. En el modo de capas por color, cada color RGB tiene su propia capa HATCH_RRGGBB. |
 | Sombreado dibujado como muchas líneas paralelas | Un **HATCH** con patrón (ángulo y separación del PDF) |
 | Arena, hormigón, grava, tierra, ladrillo, aislante o puntos dibujados como muchos trazos y puntos | Un **HATCH** con el patrón estándar (AR-SAND, AR-CONC, GRAVEL, EARTH, BRICK, INSUL, DOTS…) a la escala y con el ángulo medidos en el PDF |
 | Texto | **TEXT** con la fuente del PDF (Arial, Times New Roman, Courier New, Calibri…, negrita y cursiva), su tamaño y su longitud; las líneas apiladas forman un párrafo **MTEXT**, alineado a la izquierda, centrado o a la derecha como en el PDF |

@@ -41,7 +41,7 @@ F3 switches snapping on or off.
 | Curves in several pieces | One exact **SPLINE** |
 | Touching segments | One **LWPOLYLINE** (closed when it loops) |
 | Dash patterns, or dashes drawn as separate pieces | One line with a linetype **CENTER**, **DASHED**, **DASHDOT**, **PHANTOM**… measured on the PDF |
-| Filled areas | Solid **HATCH** on layer HATCH |
+| Filled areas | Solid **HATCH** on layer HATCH. In colour layer mode, each RGB colour gets its own HATCH_RRGGBB layer. |
 | Hatching drawn as many parallel lines | One pattern **HATCH** (angle and spacing of the PDF) |
 | Sand, concrete, gravel, earth, brick, insulation or dots drawn as many dashes and dots | One **HATCH** with the standard pattern (AR-SAND, AR-CONC, GRAVEL, EARTH, BRICK, INSUL, DOTS…) at the scale and angle measured on the PDF |
 | Text | **TEXT** in the PDF's font (Arial, Times New Roman, Courier New, Calibri…, bold and italic), size and length; stacked lines become one **MTEXT** paragraph, left-aligned, centred or right-aligned like the PDF |

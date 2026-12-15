@@ -98,3 +98,28 @@ def test_black_lines_are_aci7_bylayer(sample_plan, tmp_path):
     for e in doc.modelspace().query("LINE LWPOLYLINE"):
         if e.dxf.layer.startswith("GEO_BLACK"):
             assert e.dxf.color == 256               # ByLayer
+
+
+@pytest.mark.parametrize("mode", ["color", "style", "single"])
+@pytest.mark.parametrize("palette", ["aci", "true"])
+def test_solid_hatch_layers(tmp_path, mode, palette):
+    from convertcad.core.dxf_writer import DxfWriter, Transform, WriterSettings
+    from convertcad.core.extractor import PageData, RawFill
+
+    colors = ["010101", "010102", "FEFEFE", "FEFEFD", "FF0000", "FE0000", "FF0000"]
+    page = PageData(1, 200, 200)
+    for i, rgb in enumerate(colors):
+        x = i * 20
+        page.fills.append(RawFill([(x, 0), (x + 10, 0), (x, 10)],
+                                  tuple(bytes.fromhex(rgb))))
+    writer = DxfWriter(WriterSettings(layer_mode=mode, color_mode=palette,
+                                      ignore_white_fills=False))
+    writer.write_hatches(page, set(), Transform(page.height, 1))
+    out = tmp_path / "fills.dxf"
+    writer.save(str(out))
+    doc = ezdxf.readfile(out)
+    expected = [f"HATCH_{rgb}" if mode == "color" else "HATCH" for rgb in colors]
+    assert [h.dxf.layer for h in doc.modelspace().query("HATCH")] == expected
+    names = {layer.dxf.name for layer in doc.layers}
+    assert {n for n in names if n.startswith("HATCH")} == set(expected)
+    assert writer.stats.layer_counts == {n: expected.count(n) for n in set(expected)}
