@@ -2,6 +2,13 @@
 
 All notable changes to ConvertCAD. Versions follow *major.minor.patch*.
 
+## [Unreleased]
+
+### Fixed
+- In colour layer mode, solid fills now share a layer per distinct source
+  RGB colour (for example, `HATCH_FF0000` for red). Style and single layer
+  modes keep using `HATCH`.
+
 ## [1.4.0] — 2026-11-10
 
 ### Added

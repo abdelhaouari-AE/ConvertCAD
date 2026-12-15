@@ -283,8 +283,8 @@ STRINGS = {
         "المنحنيات المرسومة على عدة أجزاء تصبح SPLINE واحداً دقيقاً.",
     "How strictly a curve must match a circle to become an arc.":
         "مدى الدقة المطلوبة لمطابقة المنحنى لدائرة كي يصبح قوساً.",
-    "Filled areas become solid HATCH entities on layer HATCH.":
-        "المساحات المعبأة تصبح كيانات HATCH مصمتة في الطبقة HATCH.",
+    "Filled areas become solid HATCH entities on layer HATCH by default. In colour layer mode, each RGB colour gets its own HATCH_RRGGBB layer.":
+        "المساحات المعبأة تصبح كيانات HATCH مصمتة في الطبقة HATCH افتراضيًا. في وضع الطبقات حسب اللون، يحصل كل لون RGB على طبقة مستقلة باسم HATCH_RRGGBB.",
     "Skips white masks and page-sized backgrounds, which would hide the drawing in CAD.":
         "يتجاهل الأقنعة البيضاء والخلفيات بحجم الصفحة، التي قد تخفي الرسم في برنامج CAD.",
     "PDF text becomes editable TEXT entities.":

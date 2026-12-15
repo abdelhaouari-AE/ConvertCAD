@@ -41,7 +41,7 @@ F3 schaltet den Fang ein oder aus.
 | Kurven aus mehreren Teilen | Ein exakter **SPLINE** |
 | Sich berührende Segmente | Eine **LWPOLYLINE** (geschlossen, wenn sie eine Schleife bildet) |
 | Strichmuster oder als einzelne Teile gezeichnete Striche | Eine Linie mit einem Linientyp **CENTER**, **DASHED**, **DASHDOT**, **PHANTOM**… auf dem PDF gemessen |
-| Gefüllte Flächen | Volle **HATCH** auf dem Layer HATCH |
+| Gefüllte Flächen | Volle **HATCH** auf dem Layer HATCH. Im Modus „Layer nach Farbe“ erhält jede RGB-Farbe einen eigenen Layer HATCH_RRGGBB. |
 | Als viele parallele Linien gezeichnete Schraffur | Eine Muster-**HATCH** (Winkel und Abstand des PDF) |
 | Sand, Beton, Kies, Erde, Ziegel, Dämmung oder Punkte, als viele Striche und Punkte gezeichnet | Eine **HATCH** mit dem Standardmuster (AR-SAND, AR-CONC, GRAVEL, EARTH, BRICK, INSUL, DOTS…) mit dem auf dem PDF gemessenen Maßstab und Winkel |
 | Text | **TEXT** in der Schrift des PDFs (Arial, Times New Roman, Courier New, Calibri…, fett und kursiv), mit ihrer Größe und Länge; gestapelte Zeilen werden ein **MTEXT**-Absatz, links, zentriert oder rechts ausgerichtet wie im PDF |

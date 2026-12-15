@@ -318,8 +318,8 @@ _fr({
         "Les courbes en plusieurs morceaux deviennent une SPLINE exacte.",
     "How strictly a curve must match a circle to become an arc.":
         "Tolérance pour qu'une courbe soit reconnue comme un arc.",
-    "Filled areas become solid HATCH entities on layer HATCH.":
-        "Les zones remplies deviennent des HACHURES pleines (calque HATCH).",
+    "Filled areas become solid HATCH entities on layer HATCH by default. In colour layer mode, each RGB colour gets its own HATCH_RRGGBB layer.":
+        "Les zones remplies deviennent des HACHURES pleines (calque HATCH par défaut). En mode de calques par couleur, chaque couleur RVB a son propre calque HATCH_RRGGBB.",
     "Skips white masks and page-sized backgrounds, which would hide the drawing in CAD.":
         "Ignore les masques blancs et les fonds de page qui masqueraient le "
         "dessin dans la CAO.",

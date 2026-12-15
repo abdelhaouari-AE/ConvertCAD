@@ -283,8 +283,8 @@ STRINGS = {
         "In mehreren Teilen gezeichnete Kurven werden zu einem exakten SPLINE.",
     "How strictly a curve must match a circle to become an arc.":
         "Wie genau eine Kurve einem Kreis entsprechen muss, um ein Bogen zu werden.",
-    "Filled areas become solid HATCH entities on layer HATCH.":
-        "Gefüllte Flächen werden zu vollen HATCH-Objekten auf dem Layer HATCH.",
+    "Filled areas become solid HATCH entities on layer HATCH by default. In colour layer mode, each RGB colour gets its own HATCH_RRGGBB layer.":
+        "Gefüllte Flächen werden standardmäßig als solide HATCH-Objekte auf dem Layer HATCH angelegt. Im Modus „Layer nach Farbe“ erhält jede RGB-Farbe einen eigenen Layer HATCH_RRGGBB.",
     "Skips white masks and page-sized backgrounds, which would hide the drawing in CAD.":
         "Überspringt weiße Masken und seitengroße Hintergründe, die die Zeichnung im CAD verdecken würden.",
     "PDF text becomes editable TEXT entities.":

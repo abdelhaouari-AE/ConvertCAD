@@ -283,8 +283,8 @@ STRINGS = {
         "Las curvas dibujadas en varios trozos forman una sola SPLINE exacta.",
     "How strictly a curve must match a circle to become an arc.":
         "Con qué rigor una curva debe coincidir con un círculo para convertirse en arco.",
-    "Filled areas become solid HATCH entities on layer HATCH.":
-        "Las áreas rellenas se convierten en entidades HATCH sólidas en la capa HATCH.",
+    "Filled areas become solid HATCH entities on layer HATCH by default. In colour layer mode, each RGB colour gets its own HATCH_RRGGBB layer.":
+        "Las áreas rellenas se convierten en entidades HATCH sólidas en la capa HATCH por defecto. En el modo de capas por color, cada color RGB tiene su propia capa HATCH_RRGGBB.",
     "Skips white masks and page-sized backgrounds, which would hide the drawing in CAD.":
         "Omite las máscaras blancas y los fondos del tamaño de la página, que ocultarían el dibujo en CAD.",
     "PDF text becomes editable TEXT entities.":

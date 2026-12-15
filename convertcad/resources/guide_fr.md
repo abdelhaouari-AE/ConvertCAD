@@ -41,7 +41,7 @@ F3 active ou désactive l'accrochage.
 | Courbes en plusieurs morceaux | Une **SPLINE** exacte |
 | Segments jointifs | Une **LWPOLYLINE** (fermée si elle boucle) |
 | Motifs de tirets, ou tirets dessinés en morceaux séparés | Une ligne avec un type de ligne **CENTER**, **DASHED**, **DASHDOT**, **PHANTOM**… mesuré sur le PDF |
-| Zones remplies | **HACHURE** pleine sur le calque HATCH |
+| Zones remplies | **HACHURE** pleine sur le calque HATCH. En mode de calques par couleur, chaque couleur RVB a son propre calque HATCH_RRGGBB. |
 | Hachures dessinées en nombreuses lignes parallèles | Une **HACHURE** à motif (angle et espacement du PDF) |
 | Sable, béton, gravier, terre, brique, isolant ou points dessinés en nombreux tirets et points | Une **HACHURE** au motif standard (AR-SAND, AR-CONC, GRAVEL, EARTH, BRICK, INSUL, DOTS…) à l'échelle et à l'angle mesurés sur le PDF |
 | Texte | **TEXT** dans la police du PDF (Arial, Times New Roman, Courier New, Calibri…, gras et italique), sa taille et sa longueur ; les lignes empilées deviennent un paragraphe **MTEXT**, aligné à gauche, centré ou à droite comme dans le PDF |
